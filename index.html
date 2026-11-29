@@ -246,6 +246,8 @@ a{color:#EDEEF0}a:hover{color:#FF6B2C}
 .case-hero.ct,.case-gal figure.ct{background:#fff}
 .case-hero.ct img,.case-gal figure.ct img{object-fit:contain}
 .case-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.case-yt{margin:64px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#000;aspect-ratio:16/9}
+.case-yt iframe{width:100%;height:100%;border:0;display:block}
 .case-next{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:96px;padding-top:28px;border-top:1px solid var(--ln);text-decoration:none;color:var(--tx)}
 .case-next span{font-size:12px;color:var(--mu);text-transform:uppercase}
 .case-next b{display:block;font-size:clamp(28px,4vw,52px);font-weight:500;letter-spacing:-.04em;line-height:1.05;margin-top:8px;transition:color .3s}
@@ -865,6 +867,14 @@ a.fi.case-link{cursor:pointer}
 <p class="side-note rv">Aerial, ground and manipulator robots. Every one started on a workbench.</p>
 </div>
 <div class="bento">
+<a class="pc s6 rv" href="#case-soarm">
+<div class="im"><img src="assets/img/soarm-hero.jpg" alt="SO-ARM 101 leader and follower robotic arm setup for imitation learning" loading="lazy" style="object-position:center 45%"><span class="tagx mono">Oct 2026 · Imitation Learning</span></div>
+<div class="bd"><h3>SO-ARM 101 imitation learning<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>6-DOF manipulator teleoperated via a 3D-printed leader arm. Logged multi-camera observations (global OAK-D and wrist SIYI R1M) and joint actions with Rerun, trained an imitation learning policy, and deployed it for autonomous pick-and-place. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
+</a>
+<a class="pc s6 rv" href="#case-solar">
+<div class="im"><img src="assets/img/solar-hero.jpg" alt="Solar powered fixed wing plane on the grass, monocrystalline cells across the wing" loading="lazy" style="object-position:center 60%"><span class="tagx mono">Dec 2025 · Prototype</span></div>
+<div class="bd"><h3>Solar powered fixed wing<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>A DIY fixed wing with thin, flexible monocrystalline solar cells across the wing to extend flight endurance. An MPPT charge controller keeps the panel at its best operating point and charges the battery in flight. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
+</a>
 <a class="pc s7 rv" href="#case-nidar">
 <div class="im"><img src="assets/img/nidar-drone.jpg" alt="Blue heavy lift quadcopter on a grass field" loading="lazy"><span class="tagx hl mono">NIDAR 2025 · All India Rank 1 · 2 UAV swarm</span></div>
 <div class="bd"><h3>Latency Zero: two drone surveillance swarm<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>Mark 1 (18 kg) lifts up to 15 kg, 10 kg flight tested, and streams 4K video over a long range link while a Jetson Nano detects and aligns to people. Mark 2 (14 kg) runs a Jetson Orin Nano on a built in UPS. Swappable payloads, 30 minute flight time. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
@@ -894,14 +904,6 @@ a.fi.case-link{cursor:pointer}
 <div class="bd"><h3>TinyML illegal mining detector</h3><p>Detects illegal land and sand mining on device with Grove Vision V2 and a XIAO ESP32S3, then sends an alert to the nearest station.</p></div>
 </article>
 <!-- ===== SAMPLE PROJECTS: placeholders, not real work. Replace each with your own project or delete it before publishing. ===== -->
-<a class="pc s6 rv" href="#case-solar">
-<div class="im"><img src="assets/img/solar-hero.jpg" alt="Solar powered fixed wing plane on the grass, monocrystalline cells across the wing" loading="lazy" style="object-position:center 60%"><span class="tagx mono">Dec 2025 · Prototype</span></div>
-<div class="bd"><h3>Solar powered fixed wing<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>A DIY fixed wing with thin, flexible monocrystalline solar cells across the wing to extend flight endurance. An MPPT charge controller keeps the panel at its best operating point and charges the battery in flight. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
-</a>
-<a class="pc s6 rv" href="#case-soarm">
-<div class="im"><img src="assets/img/soarm-hero.jpg" alt="SO-ARM 101 leader and follower robotic arm setup for imitation learning" loading="lazy" style="object-position:center 45%"><span class="tagx mono">Oct 2026 · Imitation Learning</span></div>
-<div class="bd"><h3>SO-ARM 101 imitation learning<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>6-DOF manipulator teleoperated via a 3D-printed leader arm. Logged multi-camera observations (global OAK-D and wrist SIYI R1M) and joint actions with Rerun, trained an imitation learning policy, and deployed it for autonomous pick-and-place. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
-</a>
 </div>
 </div>
 <div class="film" id="bench" aria-label="Workbench builds">
@@ -1234,6 +1236,7 @@ a.fi.case-link{cursor:pointer}
 <li>Trained an imitation learning policy and validated real-world autonomous policy rollout on dynamic cube grasping and bin sorting.</li>
 </ul></div>
 </div>
+<figure class="case-yt"><iframe src="https://www.youtube-nocookie.com/embed/VTRyW6GHz14" title="SO-ARM 101 imitation learning demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
 <div class="case-gal">
 <figure><video src="assets/img/soarm-teleop.mp4" poster="assets/img/soarm-teleop-poster.jpg" muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block"></video></figure>
 <figure><video src="assets/img/soarm-rerun.mp4" poster="assets/img/soarm-rerun-poster.jpg" muted loop playsinline controls style="width:100%;height:100%;object-fit:cover;display:block"></video></figure>
@@ -1243,7 +1246,7 @@ a.fi.case-link{cursor:pointer}
 <figure><img src="assets/img/soarm-leader.jpg" alt="Blue leader arm used for teleoperation demonstration" loading="lazy"></figure>
 <figure><img src="assets/img/soarm-camera-rig.jpg" alt="Global frame OAK-D camera mount for top-down observation" loading="lazy"></figure>
 </div>
-<div class="case-links mono"><a class="pill" href="#work">← Back to projects</a></div>
+<div class="case-links mono"><a class="pill" href="https://www.youtube.com/watch?v=VTRyW6GHz14" target="_blank" rel="noopener">Watch on YouTube ↗</a><a class="pill" href="#work">← Back to projects</a></div>
 <a class="case-next" href="#honors"><div><span class="mono">Next</span><b>Honors</b></div><span class="mono">→</span></a>
 </div>
 </div>
