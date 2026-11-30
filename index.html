@@ -249,6 +249,7 @@ a{color:#EDEEF0}a:hover{color:#FF6B2C}
 .case-yt{margin:64px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#000;aspect-ratio:16/9}
 .case-yt iframe{width:100%;height:100%;border:0;display:block}
 .case-vids{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:20px;margin-top:64px}
+.case-vids.one{grid-template-columns:minmax(0,1fr)}
 .case-vids>div{min-width:0}
 .case-vids .case-yt{margin:0}
 .case-vids .case-short{aspect-ratio:9/16}
@@ -884,8 +885,8 @@ a.fi.case-link{cursor:pointer}
 <div class="bd"><h3>SO-ARM 101 imitation learning<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>6-DOF manipulator teleoperated via a 3D-printed leader arm. Logged multi-camera observations (global OAK-D and wrist SIYI R1M) and joint actions with Rerun, trained an imitation learning policy, and deployed it for autonomous pick-and-place. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
 </a>
 <a class="pc s6 rv" href="#case-ur12e">
-<div class="im"><img src="assets/img/ur12e-card.jpg" alt="Universal Robots UR12e arm with an OnRobot gripper on the lab bench" loading="lazy" style="object-position:center top"><span class="tagx mono">UR12e · Gesture control</span></div>
-<div class="bd"><h3>UR12e: gesture control, writing and pick and place<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>Projects on one 6 DOF industrial arm: gesture control with an OAK-D depth camera and MediaPipe, a welcome message written on a whiteboard for a lab inauguration, and pick and place with ROS 2 and MoveIt. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
+<div class="im"><img src="assets/img/ur12e-card.jpg" alt="Universal Robots UR12e arm with an OnRobot gripper on the lab bench" loading="lazy" style="object-position:center top"><span class="tagx mono">UR12e · Three projects</span></div>
+<div class="bd"><h3>UR12e: writing, gesture control and pick and place<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg></h3><p>Projects on one 6 DOF industrial arm: a whiteboard message welcoming Prof. Suresh Sundaram of IISc to inaugurate the robotics lab, gesture control with an OAK-D depth camera and MediaPipe, and pick and place with ROS 2 and MoveIt. <span class="acc mono" style="font-size:12px">OPEN CASE FILE →</span></p></div>
 </a>
 <a class="pc s7 rv" href="#case-nidar">
 <div class="im"><img src="assets/img/nidar-drone.jpg" alt="Blue heavy lift quadcopter on a grass field" loading="lazy"><span class="tagx hl mono">NIDAR 2025 · All India Rank 1 · 2 UAV swarm</span></div>
@@ -1270,7 +1271,7 @@ a.fi.case-link{cursor:pointer}
 <div>
 <div class="case-tag mono">Industrial manipulator · Universal Robots</div>
 <h2 class="case-h">UR12e <span class="serif acc">robot arm</span></h2>
-<p class="case-sub">Three projects on one industrial arm: gesture control with an OAK-D depth camera, writing on a whiteboard, and pick and place with ROS 2.</p>
+<p class="case-sub">Three projects on one industrial arm: writing on a whiteboard, gesture control with an OAK-D depth camera, and pick and place with ROS 2.</p>
 <dl class="case-meta mono">
 <div><dt>Robot</dt><dd>Universal Robots UR12e, 6 DOF</dd></div>
 <div><dt>Gripper</dt><dd>OnRobot two finger gripper</dd></div>
@@ -1282,13 +1283,16 @@ a.fi.case-link{cursor:pointer}
 <figure class="case-hero"><img src="assets/img/ur12e-card.jpg" alt="UR12e arm with an OnRobot gripper in the lab"></figure>
 </div>
 <div class="case-body">
-<div><h3 class="mono">Gesture control</h3><p>An OAK-D depth camera watches the person, and a MediaPipe model finds their skeleton. Combining the skeleton with the depth data gives its position in all three axes (X, Y and Z), and the UR12e moves in response to the gestures.</p></div>
+<div><h3 class="mono">Whiteboard writing</h3><p>The UR12e wrote a message on the whiteboard to welcome Prof. Suresh Sundaram from the Indian Institute of Science (IISc), who came to inaugurate the robotics lab.</p></div>
 <div><h3 class="mono">Also on the UR12e</h3><ul>
-<li>Whiteboard writing: the arm wrote a welcome message on a whiteboard for a lab inauguration.</li>
+<li>Gesture control: An OAK-D depth camera watches the person, and a MediaPipe model finds their skeleton. Combining the skeleton with the depth data gives its position in all three axes (X, Y and Z), and the UR12e moves in response to the gestures.</li>
 <li>Pick and place with ROS 2: a joint trajectory controller, Gazebo launch files and IKFast inverse kinematics through MoveIt (2024).</li>
 </ul></div>
 </div>
-<div class="case-vids">
+<div class="case-vids one">
+<div><figure class="case-yt"><iframe src="https://www.youtube-nocookie.com/embed/SsaVH5QTOko" title="UR12e writing a whiteboard welcome for Prof. Suresh Sundaram" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p class="mono">Whiteboard writing · Welcoming Prof. Suresh Sundaram, IISc</p></div>
+</div>
+<div class="case-vids" style="margin-top:32px">
 <div><figure class="case-yt"><iframe src="https://www.youtube-nocookie.com/embed/IciaBma_pPk" title="UR12e gesture control demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p class="mono">Gesture control · OAK-D + MediaPipe</p></div>
 <div class="vs"><figure class="case-yt case-short"><iframe src="https://www.youtube-nocookie.com/embed/h589dGrNU8Y" title="When robot teaches... UR12e short video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p class="mono">When robot teaches...</p></div>
 </div>
@@ -1298,7 +1302,7 @@ a.fi.case-link{cursor:pointer}
 <figure><img src="assets/img/ur12e-arm.jpg" alt="UR12e arm reaching out with the gripper pointing down" loading="lazy"></figure>
 <figure><img src="assets/img/ur12e-setup.jpg" alt="UR12e arm with its control box and teach pendant" loading="lazy"></figure>
 </div>
-<div class="case-links mono"><a class="pill" href="https://www.youtube.com/watch?v=IciaBma_pPk" target="_blank" rel="noopener">Watch gesture control on YouTube ↗</a><a class="pill" href="https://www.youtube.com/shorts/h589dGrNU8Y" target="_blank" rel="noopener">Watch the Short ↗</a><a class="pill" href="#work">← Back to projects</a></div>
+<div class="case-links mono"><a class="pill" href="https://www.youtube.com/watch?v=SsaVH5QTOko" target="_blank" rel="noopener">Watch whiteboard writing on YouTube ↗</a><a class="pill" href="https://www.youtube.com/watch?v=IciaBma_pPk" target="_blank" rel="noopener">Watch gesture control on YouTube ↗</a><a class="pill" href="https://www.youtube.com/shorts/h589dGrNU8Y" target="_blank" rel="noopener">Watch the Short ↗</a><a class="pill" href="#work">← Back to projects</a></div>
 <a class="case-next" href="#honors"><div><span class="mono">Next</span><b>Honors</b></div><span class="mono">→</span></a>
 </div>
 </div>
