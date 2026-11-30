@@ -248,7 +248,18 @@ a{color:#EDEEF0}a:hover{color:#FF6B2C}
 .case-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
 .case-yt{margin:64px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--ln);background:#000;aspect-ratio:16/9}
 .case-yt iframe{width:100%;height:100%;border:0;display:block}
-.case-yt.case-short{margin:0 auto;width:100%;max-width:360px;aspect-ratio:9/16}
+.case-vids{display:grid;grid-template-columns:minmax(0,256fr) minmax(0,81fr);gap:20px;margin-top:64px}
+.case-vids>div{min-width:0}
+.case-vids .case-yt{margin:0}
+.case-vids .case-short{aspect-ratio:9/16}
+.case-vids p{margin:12px 0 0;font-size:12px;color:var(--mu)}
+.case-gal.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.case-gal.g4 figure{aspect-ratio:3/4}
+@media (max-width:960px){
+  .case-vids{grid-template-columns:minmax(0,1fr);gap:32px}
+  .case-vids>.vs{width:100%;max-width:360px;margin:0 auto}
+  .case-gal.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 .case-next{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-top:96px;padding-top:28px;border-top:1px solid var(--ln);text-decoration:none;color:var(--tx)}
 .case-next span{font-size:12px;color:var(--mu);text-transform:uppercase}
 .case-next b{display:block;font-size:clamp(28px,4vw,52px);font-weight:500;letter-spacing:-.04em;line-height:1.05;margin-top:8px;transition:color .3s}
@@ -1268,7 +1279,7 @@ a.fi.case-link{cursor:pointer}
 <div><dt>Pick and place</dt><dd>ROS 2, MoveIt, IKFast, Gazebo</dd></div>
 </dl>
 </div>
-<figure class="case-hero" style="aspect-ratio:4/5"><img src="assets/img/ur12e-hero.jpg" alt="UR12e arm, OnRobot gripper and control box on the lab bench"></figure>
+<figure class="case-hero"><img src="assets/img/ur12e-card.jpg" alt="UR12e arm with an OnRobot gripper in the lab"></figure>
 </div>
 <div class="case-body">
 <div><h3 class="mono">Gesture control</h3><p>An OAK-D depth camera watches the person, and a MediaPipe model finds their skeleton. Combining the skeleton with the depth data gives its position in all three axes (X, Y and Z), and the UR12e moves in response to the gestures.</p></div>
@@ -1277,15 +1288,15 @@ a.fi.case-link{cursor:pointer}
 <li>Pick and place with ROS 2: a joint trajectory controller, Gazebo launch files and IKFast inverse kinematics through MoveIt (2024).</li>
 </ul></div>
 </div>
-<figure class="case-yt"><iframe src="https://www.youtube-nocookie.com/embed/IciaBma_pPk" title="UR12e gesture control demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
-<div class="case-body" style="align-items:center">
-<div><h3 class="mono">Short video</h3><p>When robot teaches...</p></div>
-<figure class="case-yt case-short"><iframe src="https://www.youtube-nocookie.com/embed/h589dGrNU8Y" title="When robot teaches... UR12e short video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
+<div class="case-vids">
+<div><figure class="case-yt"><iframe src="https://www.youtube-nocookie.com/embed/IciaBma_pPk" title="UR12e gesture control demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p class="mono">Gesture control · OAK-D + MediaPipe</p></div>
+<div class="vs"><figure class="case-yt case-short"><iframe src="https://www.youtube-nocookie.com/embed/h589dGrNU8Y" title="When robot teaches... UR12e short video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure><p class="mono">When robot teaches...</p></div>
 </div>
-<div class="case-gal">
-<figure style="aspect-ratio:3/4"><img src="assets/img/ur12e-gripper.jpg" alt="Close up of the OnRobot gripper on the UR12e wrist" loading="lazy"></figure>
-<figure style="aspect-ratio:3/4"><img src="assets/img/ur12e-arm.jpg" alt="UR12e arm reaching out with the gripper pointing down" loading="lazy"></figure>
-<figure style="aspect-ratio:3/4"><img src="assets/img/ur12e-setup.jpg" alt="UR12e arm with its control box and teach pendant" loading="lazy"></figure>
+<div class="case-gal g4">
+<figure><img src="assets/img/ur12e-hero.jpg" alt="Full view of the UR12e arm, OnRobot gripper and control box on the lab bench" loading="lazy"></figure>
+<figure><img src="assets/img/ur12e-gripper.jpg" alt="Close up of the OnRobot gripper on the UR12e wrist" loading="lazy"></figure>
+<figure><img src="assets/img/ur12e-arm.jpg" alt="UR12e arm reaching out with the gripper pointing down" loading="lazy"></figure>
+<figure><img src="assets/img/ur12e-setup.jpg" alt="UR12e arm with its control box and teach pendant" loading="lazy"></figure>
 </div>
 <div class="case-links mono"><a class="pill" href="https://www.youtube.com/watch?v=IciaBma_pPk" target="_blank" rel="noopener">Watch gesture control on YouTube ↗</a><a class="pill" href="https://www.youtube.com/shorts/h589dGrNU8Y" target="_blank" rel="noopener">Watch the Short ↗</a><a class="pill" href="#work">← Back to projects</a></div>
 <a class="case-next" href="#honors"><div><span class="mono">Next</span><b>Honors</b></div><span class="mono">→</span></a>
